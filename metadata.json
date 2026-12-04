@@ -1,0 +1,6 @@
+{
+  "name": "NgàyLàm — Sổ Tay & Quản Lý Công Việc Từng Ngày",
+  "description": "Ứng dụng ghi chú công việc, lập kế hoạch theo khung giờ và sổ tay nhật ký làm việc cho từng ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
